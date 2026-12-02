@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Cheat Monument",
+    "cost": 1,
+    "gold": 9999,
+    "science": 9999,
+    "culture": 9999,
+    "happiness": 100,
+    "uniques": ["[+500]% Production [in this city]"]
+  }
+]
